@@ -31,3 +31,5 @@ Ask questions about college documents (PDF, saved web pages, text) and see the p
 | Project report upload date | Correct |
 | What is taught in Soft Computing | Mixed M.Tech and B.Tech; prompt changed to separate programmes (retest) |
 | Hostel mess menu / cricket World Cup | Correctly refused |
+
+**Live demo:** https://college-rag-npmc24iaoltplufmshjmxf.streamlit.app/
